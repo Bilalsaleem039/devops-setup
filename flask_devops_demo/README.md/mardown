@@ -1,0 +1,7 @@
+# Flask DevOps Demo  
+A Python app deployed via GitHub → Jenkins → Argo CD.  
+
+## Steps to Run  
+1. Clone this repo.  
+2. Run `docker build -t flask-devops-demo .`  
+3. Deploy with Argo CD.  

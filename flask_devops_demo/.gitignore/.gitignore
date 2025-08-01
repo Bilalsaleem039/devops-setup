@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Docker
+**/docker-compose.yml
+**/.dockerignore
+
+# Kubernetes
+**/kubeconfig
+
+# IDE (VS Code)
+.vscode/
